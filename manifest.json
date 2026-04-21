@@ -1,0 +1,10 @@
+{
+  "name": "个人财富配置",
+  "short_name": "财富配置",
+  "description": "个人财富管理工具",
+  "theme_color": "#4CAF50",
+  "background_color": "#f0f2f5",
+  "display": "standalone",
+  "scope": "/wealthInfo/",
+  "start_url": "/wealthInfo/index.html"
+}
